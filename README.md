@@ -1,4 +1,4 @@
-# Olá eu  sou a esdras,!
+# Olá eu  sou a esdras!
 estudante da área de manufatura digital
 
 # sobre mim 
