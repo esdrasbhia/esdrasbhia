@@ -2,9 +2,6 @@
 estudante da área de manufatura digital
 
 # sobre mim 
-atualmente aprendendo programação linguagem python e evoluido aos poucos
-e tem 1 semana que não assistia a aula de aplicação computacional para industria 
-porque quebrei meu amado dedão 
-
+tenho 17 anos e sou estudante do curso manufatura digital
 ## onde me encontrar 
-instagram bibisxc 
+ig: bibisxc 
