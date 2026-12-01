@@ -1,8 +1,4 @@
-# Olá eu  sou a esdras!
-estudante da área de manufatura digital
-
-# sobre mim 
-tenho 17 anos e sou estudante do curso manufatura digital
-
-## onde me encontrar 
-ig: bibisxc 
+17y | Digital Manufacturing 💻
+Creative mind, always learning.
+📍 Brazil 🇧🇷
+IG: @bibixc****
